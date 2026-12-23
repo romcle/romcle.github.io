@@ -58,14 +58,15 @@ nav a:hover{background:#ffffff1f}
 .pave button.on{background:var(--rouge);border-color:var(--rouge);color:#fff}.pave [data-k=ArrowUp]{grid-column:2}.pave [data-k=ArrowLeft]{grid-column:1}
 .modes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.modes button{padding:0 14px}
 .modes [aria-pressed=true]{background:var(--mat);border-color:var(--mat);color:#fff}
-.choix.deuxc{grid-template-columns:repeat(2,minmax(0,1fr))}
 
 .lang{display:flex;gap:2px}.lang button{border:0;padding:0 9px;font-size:14px;color:#d8e6de}.lang button:hover{background:#ffffff1f}.lang [aria-pressed=true]{background:#fcfdf8;color:var(--encre)}
 .bilan{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;margin-top:18px;align-items:start}
-#tbg,#cmd{width:100%;height:270px;display:block}
+#bot{width:100%;aspect-ratio:3/1.92;display:block;background:#0a4535;cursor:crosshair}
+#robot .piste{align-self:start}
+#tbg,#cmd,#bgr{width:100%;height:270px;display:block}
 .res.quatre{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:18px}
 .tab{overflow-x:auto;margin-bottom:16px}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.35;font-variant-numeric:tabular-nums}
-td{white-space:nowrap}th,td{padding:9px 4px 9px 0;text-align:right;border-bottom:1px solid var(--filet);font-weight:400}th:first-child{text-align:left}thead th{font-weight:600;font-size:14px}tr>:last-child{font-weight:600;color:var(--rouge)}
+td{white-space:nowrap}th,td{padding:9px 4px 9px 0;text-align:right;border-bottom:1px solid var(--filet);font-weight:400}th:first-child{text-align:left}thead th{font-weight:600;font-size:14px}.vous tr>:last-child,.moi{font-weight:600;color:var(--rouge)}
 
 /* choix du projet */
 #projets,#labo{padding-bottom:40px}
@@ -156,7 +157,7 @@ footer li{display:flex;justify-content:space-between;padding:12px 0;border-botto
 }
 @media(max-width:1300px){#regle .g{display:none}}
 @media(max-width:900px){.proto{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pieces{grid-column:1/-1}}
-@media(max-width:760px){.choix,.choix.deuxc{grid-template-columns:minmax(0,1fr);gap:12px}.choix button{flex-direction:row}.choix svg{width:34%;aspect-ratio:auto;flex:none}.choix span{border-top:0;border-left:5px solid transparent;padding:14px}.choix [aria-expanded=true] span{border-left-color:var(--rouge)}.choix b{font-size:18px}}
+@media(max-width:760px){.choix{grid-template-columns:minmax(0,1fr);gap:12px}.choix button{flex-direction:row}.choix svg{width:34%;aspect-ratio:auto;flex:none}.choix span{border-top:0;border-left:5px solid transparent;padding:14px}.choix [aria-expanded=true] span{border-left-color:var(--rouge)}.choix b{font-size:18px}}
 @media(max-width:700px){.etapes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.proto{grid-template-columns:minmax(0,1fr)}nav .opt{display:none}nav .wrap{gap:2px}nav a{padding:11px 7px}table{font-size:13px}thead th{font-size:12px}th,td{padding-right:0;padding-left:5px}th:first-child{padding-left:0}.sols button{grid-template-columns:7.8em minmax(0,1fr) 3.2em;padding:0 6px;font-size:14px}.cle div{padding:10px 8px;font-size:13px}.cle strong{font-size:18px}dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.choix button{transition:none}.projet .feuille{animation:none}}
@@ -293,8 +294,9 @@ footer li{display:flex;justify-content:space-between;padding:12px 0;border-botto
 
 <section id="labo"><div class="wrap">
  <h2 class="intitule">Quel labo voulez-vous essayer ?</h2>
- <div class="choix deuxc">
+ <div class="choix">
   <button type="button" data-p="turtlebot" aria-controls="turtlebot"><svg viewBox="0 0 320 180" aria-hidden="true"><path d="M150 100L40 30H200V10H300V70L250 60V150L200 165H60Z" fill="#1c7559"/><path d="M40 30H200V10H300V70M250 60V150M200 165H60" fill="none" stroke="#f1efb9" stroke-width="5"/><g stroke="#ff6f59" stroke-width="1.5" opacity=".7"><path d="M150 100L40 30M150 100L110 30M150 100L200 20M150 100L300 40M150 100L250 90M150 100L250 140M150 100L170 165M150 100L90 165"/></g><g fill="#ff6f59"><circle cx="110" cy="30" r="5"/><circle cx="200" cy="20" r="5"/><circle cx="300" cy="40" r="5"/><circle cx="250" cy="90" r="5"/><circle cx="250" cy="140" r="5"/><circle cx="170" cy="165" r="5"/><circle cx="90" cy="165" r="5"/></g><circle cx="150" cy="100" r="19" fill="#fcfdf8"/><path d="M150 100L166 91" stroke="#14231d" stroke-width="4"/></svg><span><b>TurtleBot et LiDAR</b>ROS 2, robotique terrestre<em>Pilotez-le ou laissez-le explorer</em></span></button>
+  <button type="button" data-p="robot" aria-controls="robot"><svg viewBox="0 0 320 180" aria-hidden="true"><path d="M128 90L290 90" stroke="#ff6f59" stroke-width="4"/><path d="M118 62L222 0" stroke="#f1efb9" stroke-width="3" stroke-dasharray="8 7"/><path d="M118 118L222 180" stroke="#8fd6bd" stroke-width="3" stroke-dasharray="8 7"/><path d="M290 0V180" stroke="#f1efb9" stroke-width="9"/><circle cx="184" cy="154" r="17" fill="#8fd6bd"/><g fill="#14231d" stroke="#f1efb9" stroke-width="2"><rect x="58" y="30" width="44" height="15" rx="3"/><rect x="58" y="135" width="44" height="15" rx="3"/></g><circle cx="80" cy="90" r="47" fill="#fcfdf8"/><rect x="60" y="72" width="36" height="36" rx="2" fill="#0a4535"/><g fill="#14231d"><rect x="118" y="80" width="12" height="20" rx="2"/><rect x="-6" y="-10" width="12" height="20" rx="2" transform="translate(116 62) rotate(-31)"/><rect x="-6" y="-10" width="12" height="20" rx="2" transform="translate(116 118) rotate(31)"/></g></svg><span><b>Robot autonome à télémètres</b>Électronique, C et machine à états<em>Posez des obstacles devant lui</em></span></button>
   <button type="button" data-p="correcteur" aria-controls="correcteur"><svg viewBox="0 0 320 180" aria-hidden="true"><path d="M20 80H300" stroke="#fff" stroke-width="3" stroke-dasharray="10 8"/><path d="M20 160C60 160 60 25 100 25S140 118 175 100S215 72 240 78S280 80 300 80" fill="none" stroke="#ff6f59" stroke-width="6"/></svg><span><b>Régler un PID</b>Automatique<em>Trouvez le bon réglage</em></span></button>
  </div>
 </div></section>
@@ -332,6 +334,44 @@ footer li{display:flex;justify-content:space-between;padding:12px 0;border-botto
  <p class="retour"><button type="button" data-p="" data-z="labo">Voir les autres labos</button></p>
 </div></section>
 
+<section id="robot" class="projet" data-z="labo" hidden><div class="wrap"><div class="feuille">
+ <h2>Robot autonome à télémètres</h2>
+ <p class="lead">Trois télémètres infrarouges à l'avant, deux moteurs, un microcontrôleur. Cinquante fois par seconde, une machine à états lit les distances et choisit quoi faire.</p>
+ <div class="simu">
+  <div class="piste"><canvas id="bot" role="img" aria-label="Piste vue de dessus : le robot évite les obstacles. Cliquez pour poser ou retirer un obstacle."></canvas>
+   <div class="cle plein"><div style="--c:#f1efb9"><strong id="bg"></strong>moteur gauche</div><div style="--c:#f1efb9"><strong id="bd"></strong>moteur droit</div><div style="--c:#ff6f59"><strong id="bc"></strong>distance devant</div></div></div>
+  <div>
+   <p style="margin-bottom:14px">Cliquez sur la piste pour poser un obstacle, ou sur un obstacle rond pour le retirer.</p>
+   <div class="modes"><button type="button" id="bob">Obstacle devant</button><button type="button" id="brec" aria-pressed="false">Recul à 15 cm</button><button type="button" id="bpau" aria-pressed="false">Pause</button><button type="button" id="braz">Remettre à zéro</button></div>
+   <label for="bv">Vitesse d'avance <output id="obv"></output><input type="range" id="bv" min="10" max="80" step="5" value="30"></label>
+   <label for="bs">Seuil des télémètres latéraux <output id="obs"></output><input type="range" id="bs" min="15" max="60" step="5" value="30"></label>
+   <label for="ba">Accélération par cycle <output id="oba"></output><input type="range" id="ba" min="1" max="20" step="1" value="5"></label>
+   <h3 id="betat" aria-live="off"></h3>
+   <p id="bexpl" style="margin-top:8px"></p>
+  </div>
+ </div>
+ <h3 class="sous">Résultats des essais</h3>
+ <div class="bilan">
+  <div class="piste"><canvas id="bgr" role="img" aria-label="Distances lues par les trois télémètres sur les 12 dernières secondes"></canvas>
+   <div class="cle plein"><div style="--c:#f1efb9"><strong id="t1"></strong>télémètre gauche</div><div style="--c:#ff6f59"><strong id="t2"></strong>télémètre central</div><div style="--c:#8fd6bd"><strong id="t3"></strong>télémètre droit</div></div></div>
+  <div>
+   <div class="res quatre"><div><strong id="b1"></strong>durée</div><div><strong id="b2"></strong>distance parcourue</div><div><strong id="b3"></strong>virages</div><div><strong id="b4"></strong>chocs</div></div>
+   <p style="font-weight:600">Essais de 3 minutes finis sans rester coincé, en %</p>
+   <div class="tab" style="margin-bottom:8px"><table><thead><tr><th scope="col">Vitesse (%)</th><th scope="col">Seuil 20 cm</th><th scope="col">30 cm</th><th scope="col">45 cm</th><th scope="col">30 cm et recul</th></tr></thead><tbody><tr><th scope="row">20</th><td>88</td><td>51</td><td>0</td><td>60</td></tr><tr><th scope="row">30</th><td>89</td><td class="moi">53</td><td>0</td><td>78</td></tr><tr><th scope="row">40</th><td>68</td><td>56</td><td>0</td><td>96</td></tr><tr><th scope="row">60</th><td>0</td><td>0</td><td>0</td><td>11</td></tr><tr><th scope="row">80</th><td>0</td><td>0</td><td>0</td><td>3</td></tr></tbody></table></div>
+   <p class="petit">1 000 essais simulés par case, départ au hasard. En rouge, le réglage du sujet.</p>
+  </div>
+ </div>
+ <div class="faits">
+  <div><h3>La vitesse décide</h3><p>Jusqu'à 40 % de commande, le robot finit souvent ses 3 minutes. À 60 %, il reste presque toujours coincé avant la fin.</p></div>
+  <div><h3>Un capteur trompeur de près</h3><p>Sous 7 cm environ, la tension du télémètre infrarouge redescend. À 3 cm, la formule du sujet annonce 23 cm : le robot croit la voie libre.</p></div>
+  <div><h3>Reculer change tout</h3><p>Le programme du sujet ne recule jamais. Avec un recul à 15 cm, la réussite passe de 53 à 78 % à son réglage, et de 56 à 96 % à 40 % de vitesse.</p></div>
+ </div>
+ <p class="petit" style="margin-top:28px">D'après le projet d'électronique de Valentin Gies, à l'Université de Toulon. Dimensions du robot supposées ; 100 % de commande vaut ici 1 m/s.</p>
+ <div class="ctas" style="margin-top:14px"><a class="btn" href="https://www.vgies.com/downloads/Cours/Enonce-Projet-Electronique-Partie-1-Robot-Autonome.pdf">Lire le sujet</a></div>
+</div>
+ <p class="retour"><button type="button" data-p="" data-z="labo">Voir les autres labos</button></p>
+</div></section>
+
 <section id="correcteur" class="projet" data-z="labo" hidden><div class="wrap"><div class="feuille">
  <h2>Régler un PID</h2>
  <p class="lead">Une masse sur ressort doit rejoindre la consigne. Trop de gain, elle oscille ; pas assez, elle n'arrive jamais.</p>
@@ -350,7 +390,7 @@ footer li{display:flex;justify-content:space-between;padding:12px 0;border-botto
   <div class="piste"><canvas id="cmd" role="img" aria-label="Effort demandé à l'actionneur au fil du temps"></canvas>
    <div class="cle plein"><div style="--c:#ff6f59"><strong id="cm"></strong>effort maximal</div><div style="--c:#ff6f59"><strong id="cf"></strong>effort final</div><div style="--c:#f1efb9"><strong id="ck"></strong>Ki maximal</div></div></div>
   <div>
-   <div class="tab"><table><thead><tr><th scope="col">Mesure</th><th scope="col">P seul</th><th scope="col">Oscillant</th><th scope="col">Équilibré</th><th scope="col">Vous</th></tr></thead><tbody id="tp"><tr><th scope="row">Dépassement (%)</th><td></td><td></td><td></td><td></td></tr><tr><th scope="row">Montée 10-90 % (s)</th><td></td><td></td><td></td><td></td></tr><tr><th scope="row">Réponse à 5 % (s)</th><td></td><td></td><td></td><td></td></tr><tr><th scope="row">Erreur à 6 s (%)</th><td></td><td></td><td></td><td></td></tr><tr><th scope="row">Effort maximal (N)</th><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+   <div class="tab"><table class="vous"><thead><tr><th scope="col">Mesure</th><th scope="col">P seul</th><th scope="col">Oscillant</th><th scope="col">Équilibré</th><th scope="col">Vous</th></tr></thead><tbody id="tp"><tr><th scope="row">Dépassement (%)</th><td></td><td></td><td></td><td></td></tr><tr><th scope="row">Montée 10-90 % (s)</th><td></td><td></td><td></td><td></td></tr><tr><th scope="row">Réponse à 5 % (s)</th><td></td><td></td><td></td><td></td></tr><tr><th scope="row">Erreur à 6 s (%)</th><td></td><td></td><td></td><td></td></tr><tr><th scope="row">Effort maximal (N)</th><td></td><td></td><td></td><td></td></tr></tbody></table></div>
    <p id="stab"></p>
    <p class="petit" style="margin-top:12px">Masse de 1 kg, amortissement de 2 N·s/m, ressort de 6 N/m, consigne de 1 m.</p>
   </div>
@@ -398,7 +438,57 @@ footer li{display:flex;justify-content:space-between;padding:12px 0;border-botto
 {
 const $=i=>document.getElementById(i),RM=matchMedia('(prefers-reduced-motion: reduce)').matches,D=180/Math.PI;
 /* ---------- Langue : le français est dans la page, l'anglais ici ---------- */
-const EN={"Navigation principale":"Main navigation",
+const EN={"Robot autonome à télémètres":"Autonomous robot with rangefinders",
+"Électronique, C et machine à états":"Electronics, C and state machine",
+"Posez des obstacles devant lui":"Put obstacles in its way",
+"Trois télémètres infrarouges à l'avant, deux moteurs, un microcontrôleur. Cinquante fois par seconde, une machine à états lit les distances et choisit quoi faire.":"Three infrared rangefinders at the front, two motors, one microcontroller. Fifty times a second, a state machine reads the distances and decides what to do.",
+"Piste vue de dessus : le robot évite les obstacles. Cliquez pour poser ou retirer un obstacle.":"Top view of the arena: the robot avoids obstacles. Click to add or remove an obstacle.",
+"moteur gauche":"left motor",
+"moteur droit":"right motor",
+"distance devant":"distance ahead",
+"Cliquez sur la piste pour poser un obstacle, ou sur un obstacle rond pour le retirer.":"Click on the arena to add an obstacle, or on a round obstacle to remove it.",
+"Obstacle devant":"Obstacle ahead",
+"Recul à 15 cm":"Reverse at 15 cm",
+"Pause":"Pause",
+"Remettre à zéro":"Reset",
+"Vitesse d'avance":"Forward speed",
+"Seuil des télémètres latéraux":"Side rangefinder threshold",
+"Accélération par cycle":"Acceleration per cycle",
+"Il attend":"Waiting",
+"Une seconde d'arrêt avant de démarrer.":"One second of standstill before starting.",
+"Aucun obstacle signalé : les deux moteurs tournent à la même vitesse.":"No obstacle reported: both motors run at the same speed.",
+"Il avance quand même":"Moving forward anyway",
+"Obstacle des deux côtés à la fois : le programme du sujet ne prévoit pas ce cas et continue tout droit.":"Obstacles on both sides at once: the assignment's program does not cover this case and goes straight on.",
+"Il tourne à gauche":"Turning left",
+"Obstacle à droite : le moteur gauche s'arrête, le droit continue.":"Obstacle on the right: the left motor stops, the right one keeps going.",
+"Il tourne à droite":"Turning right",
+"Obstacle à gauche : le moteur droit s'arrête, le gauche continue.":"Obstacle on the left: the right motor stops, the left one keeps going.",
+"Il tourne sur place":"Turning on the spot",
+"Obstacle à moins de 20 cm devant : les moteurs tournent en sens inverse l'un de l'autre.":"Obstacle less than 20 cm ahead: the motors turn in opposite directions.",
+"Un télémètre lit moins de 15 cm : il recule en tournant un peu.":"A rangefinder reads less than 15 cm: it reverses while turning slightly.",
+"Il est bloqué":"Stuck",
+"Il pousse contre un obstacle. Il sera replacé au bout de 3 secondes.":"It is pushing against an obstacle. It will be moved after 3 seconds.",
+"D'après le projet d'électronique de Valentin Gies, à l'Université de Toulon. Dimensions du robot supposées ; 100 % de commande vaut ici 1 m/s.":"Based on the electronics project by Valentin Gies, University of Toulon. Robot dimensions are assumed; a 100% command means 1 m/s here.",
+"Lire le sujet":"Read the assignment (in French)",
+"Résultats des essais":"Test results",
+"Distances lues par les trois télémètres sur les 12 dernières secondes":"Distances read by the three rangefinders over the last 12 seconds",
+"télémètre gauche":"left rangefinder",
+"télémètre central":"centre rangefinder",
+"télémètre droit":"right rangefinder",
+"durée":"time",
+"virages":"turns",
+"Essais de 3 minutes finis sans rester coincé, en %":"3-minute runs finished without getting stuck, in %",
+"Vitesse (%)":"Speed (%)",
+"Seuil 20 cm":"20 cm threshold",
+"30 cm et recul":"30 cm and reverse",
+"1 000 essais simulés par case, départ au hasard. En rouge, le réglage du sujet.":"1,000 simulated runs per cell, random start. In red, the assignment's setting.",
+"La vitesse décide":"Speed decides",
+"Jusqu'à 40 % de commande, le robot finit souvent ses 3 minutes. À 60 %, il reste presque toujours coincé avant la fin.":"Up to a 40% command, the robot often completes its 3 minutes. At 60%, it almost always gets stuck before the end.",
+"Un capteur trompeur de près":"A sensor that lies up close",
+"Sous 7 cm environ, la tension du télémètre infrarouge redescend. À 3 cm, la formule du sujet annonce 23 cm : le robot croit la voie libre.":"Below about 7 cm, the infrared rangefinder's voltage drops again. At 3 cm, the assignment's formula reports 23 cm: the robot thinks the way is clear.",
+"Reculer change tout":"Reversing changes everything",
+"Le programme du sujet ne recule jamais. Avec un recul à 15 cm, la réussite passe de 53 à 78 % à son réglage, et de 56 à 96 % à 40 % de vitesse.":"The assignment's program never reverses. With a reverse at 15 cm, success goes from 53 to 78% at its setting, and from 56 to 96% at 40% speed.",
+"Navigation principale":"Main navigation",
 "Langue du site":"Site language",
 "Projets":"Projects",
 "Labo":"Lab",
@@ -655,7 +745,7 @@ const tx=s=>LG==='en'?EN[s]??s:s,FIXE=[];
 for(const a of['aria-label','alt'])for(const e of document.querySelectorAll('['+a+']')){const k=e.getAttribute(a);if(EN[k]&&!e.dataset.l)FIXE.push([v=>e.setAttribute(a,v),k,'',''])}
 const d=document.querySelector('meta[name=description]');if(d)FIXE.push([v=>d.content=v,d.content,'','']);const t=document.title;FIXE.push([v=>document.title=v,t,'',''])}
 function langue(g){LG=g;document.documentElement.lang=g;for(const[f,k,a,z]of FIXE)f(a+tx(k)+z);for(const b of document.querySelectorAll('[data-l]'))b.setAttribute('aria-pressed',b.dataset.l===g);
- calc();pid();regN();regL();maj();dis(dis.s,dis.n);dit='';etatT();courbe();[...pg.children].forEach((e,i)=>e.alt=tx('Rapport, page')+' '+(i+1))}
+ calc();pid();regN();regL();maj();dis(dis.s,dis.n);dit='';etatT();courbe();robA.texte();[...pg.children].forEach((e,i)=>e.alt=tx('Rapport, page')+' '+(i+1))}
 for(const b of document.querySelectorAll('[data-l]'))b.addEventListener('click',()=>{const g=b.dataset.l;langue(g);try{localStorage.setItem('langue',g)}catch{}try{const u=new URL(location.href);if(u.searchParams.has('lang')){u.searchParams.set('lang',g);history.replaceState(null,'',u)}}catch{}});
 const pct=(x,n=0)=>fr(x,n)+(LG==='en'?'%':' %');
 const fr=(x,n=0)=>x.toLocaleString(LG==='en'?'en-GB':'fr-FR',{minimumFractionDigits:n,maximumFractionDigits:n});
@@ -882,6 +972,57 @@ for(const q of document.querySelectorAll('.pave button')){const c=q.dataset.k;q.
 const FL=['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'],zt=document.querySelector('#turtlebot .simu');
 zt.addEventListener('keydown',e=>{if(FL.includes(e.key)){e.preventDefault();touche(e.key,true)}});zt.addEventListener('keyup',e=>{if(FL.includes(e.key))touche(e.key,false)});tc.addEventListener('blur',()=>FL.forEach(q=>touche(q,false)));tc.addEventListener('pointerdown',()=>tc.focus({preventScroll:true}));
 
+/* ---------- Robot autonome : télémètres infrarouges et machine à états ---------- */
+let vuR=false,robA;
+{const AX=3,AY=1.92,RB=.12,VO=.2,ANG=.6,VM=1; /* piste en m ; 100 % = 1 m/s ; télémètres à 0 et ±34° */
+const BL=[[0,0,AX,.04],[0,AY-.04,AX,AY],[0,0,.04,AY],[AX-.04,0,AX,AY],[.95,0,1.05,.62],[1.75,1.15,1.85,AY],[2.35,.55,2.65,.8]],P0=[[.6,1.3,.09],[1.45,.75,.08]];
+let po=P0.map(p=>[...p]);
+const rayon=(x,y,a)=>{const dx=Math.cos(a),dy=Math.sin(a);let d=9;for(const m of BL){let t0=0,t1=9,ok=true;for(const[o,q,lo,hi]of[[x,dx,m[0],m[2]],[y,dy,m[1],m[3]]]){if(Math.abs(q)<1e-9){if(o<lo||o>hi)ok=false}else{let e=(lo-o)/q,f=(hi-o)/q;if(e>f)[e,f]=[f,e];t0=Math.max(t0,e);t1=Math.min(t1,f)}}if(ok&&t0<=t1&&t0<d)d=t0}
+ for(const p of po){const ex=p[0]-x,ey=p[1]-y,s=ex*dx+ey*dy,h=ex*ex+ey*ey-s*s;if(s>0&&h<p[2]*p[2])d=Math.min(d,Math.max(0,s-Math.sqrt(p[2]*p[2]-h)))}return d};
+const libreA=(x,y,m=0)=>!BL.some(b=>Math.hypot(Math.max(b[0],Math.min(b[2],x))-x,Math.max(b[1],Math.min(b[3],y))-y)<RB+m)&&!po.some(p=>Math.hypot(p[0]-x,p[1]-y)<RB+p[2]+m);
+const mesure=d=>{const V=(d<7?34/12*d/7:34/(Math.min(d,80)+5))*(1+(Math.random()-.5)*.04);return Math.max(0,Math.min(80,34/Math.max(V,.01)-5))};
+const nouveau=(x,y,a)=>({x,y,a,g:0,d:0,cg:0,cd:0,e:'ATTENTE',t:0,D:80,C:80,G:80,vD:80,vC:80,vG:80,dist:0,chocs:0,vir:0,bl:false,tb:0});
+function pas20(r,v,s,ac,rec){const dt=.02;r.t+=dt;
+ const l=th=>Math.max(0,(rayon(r.x,r.y,r.a+th)-RB)*100);r.vG=l(ANG);r.vC=l(0);r.vD=l(-ANG);r.G=mesure(r.vG);r.C=mesure(r.vC);r.D=mesure(r.vD);
+ if(r.e==='ATTENTE'){if(r.t>1)r.e='AVANCE'}
+ else{let n='AVANCE';if(r.D<s&&r.C>20&&r.G>s)n='GAUCHE';else if(r.D>s&&r.C>20&&r.G<s)n='DROITE';else if(r.C<20)n='PLACE';if(rec&&Math.min(r.D,r.C,r.G)<15)n='RECULE';if(n!=='AVANCE'){if(r.t-(r.tv??-9)>.5)r.vir++;r.tv=r.t}r.e=n}
+ [r.cg,r.cd]={ATTENTE:[0,0],AVANCE:[v,v],GAUCHE:[0,v],DROITE:[v,0],PLACE:[-v/2,v/2],RECULE:[-v/2,-v*.3]}[r.e];
+ for(const[k,c]of[['g','cg'],['d','cd']])r[k]=r[k]<r[c]?Math.min(r[k]+ac,r[c]):Math.max(r[k]-ac,r[c]);
+ const u=(r.g+r.d)/200*VM,w=(r.d-r.g)/100*VM/VO;r.a+=w*dt;const X=r.x+Math.cos(r.a)*u*dt,Y=r.y+Math.sin(r.a)*u*dt;
+ if(libreA(X,Y)){r.dist+=Math.hypot(X-r.x,Y-r.y);r.x=X;r.y=Y;if(r.bl&&(r.tb+=dt)>.2){r.bl=false}}else{if(!r.bl)r.chocs++;r.bl=true;r.tb=0}
+ r.co=r.bl&&r.tb===0?(r.co||0)+dt:0}
+
+const kc=$('bot'),k=kc.getContext('2d'),gc=$('bgr'),g=gc.getContext('2d'),NOM=['G','C','D'],CO={G:'#f1efb9',C:'#ff6f59',D:'#8fd6bd'},AN={G:ANG,C:0,D:-ANG};let r=nouveau(.5,.4,.9),T=0,h=[],tr=[],av=0,reste=0,rec=false,arret=RM,dernier='',zero=[.5,.4,.9];
+const replace_=()=>{let x,y,n=0;do{x=.2+Math.random()*2.6;y=.2+Math.random()*1.5}while(!libreA(x,y,.06)&&++n<400);r=Object.assign(nouveau(x,y,Math.random()*6.28),{dist:r.dist,chocs:r.chocs,vir:r.vir});tr=[]};
+function texte(){const s=nv('bs');$('obv').textContent=pct(nv('bv'));$('obs').textContent=s+' cm';$('oba').textContent=pct(nv('ba'));
+ $('bg').textContent=pct(r.g);$('bd').textContent=pct(r.d);const c=x=>x>=79?'> 80 cm':fr(x)+' cm';$('bc').textContent=$('t2').textContent=c(r.C);$('t1').textContent=c(r.G);$('t3').textContent=c(r.D);
+ const S=Math.floor(T);$('b1').textContent=(S>=60?Math.floor(S/60)+' min ':'')+S%60+' s';$('b2').textContent=fr(r.dist,1)+' m';$('b3').textContent=r.vir;$('b4').textContent=r.chocs;
+ const[a,b]=r.co>.4?['Il est bloqué','Il pousse contre un obstacle. Il sera replacé au bout de 3 secondes.']:r.e==='AVANCE'&&r.D<s&&r.G<s?['Il avance quand même','Obstacle des deux côtés à la fois : le programme du sujet ne prévoit pas ce cas et continue tout droit.']
+  :{ATTENTE:['Il attend','Une seconde d\'arrêt avant de démarrer.'],AVANCE:['Il avance','Aucun obstacle signalé : les deux moteurs tournent à la même vitesse.'],GAUCHE:['Il tourne à gauche','Obstacle à droite : le moteur gauche s\'arrête, le droit continue.'],DROITE:['Il tourne à droite','Obstacle à gauche : le moteur droit s\'arrête, le gauche continue.'],PLACE:['Il tourne sur place','Obstacle à moins de 20 cm devant : les moteurs tournent en sens inverse l\'un de l\'autre.'],RECULE:['Il recule','Un télémètre lit moins de 15 cm : il recule en tournant un peu.']}[r.e];
+ if(dernier!==LG+a){dernier=LG+a;$('betat').textContent=tx(a);$('bexpl').textContent=tx(b)}}
+function image(t){
+ let dt=Math.max(0,Math.min(.1,(t-av)/1000||0));av=t;if(!arret){reste+=dt;while(reste>=.02){reste-=.02;T+=.02;pas20(r,nv('bv'),nv('bs'),nv('ba'),rec);if(r.co>3)replace_();const n=Math.round(T*50);if(n%3===0){h.push([T,r.G,r.C,r.D]);while(h[0][0]<T-12)h.shift()}if(n%5===0){tr.push([r.x,r.y]);if(tr.length>500)tr.shift()}}}texte();
+ const[w,H]=fit(kc,k);if(!w)return;const E=w/AX,X=x=>x*E,Y=y=>H-y*E,s=nv('bs');
+ k.strokeStyle='#f1efb91c';k.lineWidth=1;for(let i=.2;i<AX;i+=.2){k.beginPath();k.moveTo(X(i),0);k.lineTo(X(i),H);k.stroke()}for(let i=.2;i<AY;i+=.2){k.beginPath();k.moveTo(0,Y(i));k.lineTo(w,Y(i));k.stroke()}
+ k.strokeStyle='#8fd6bd80';k.lineWidth=1.5;k.beginPath();for(const p of tr)k.lineTo(X(p[0]),Y(p[1]));k.stroke();
+ k.fillStyle='#f1efb9';for(const m of BL)k.fillRect(X(m[0]),Y(m[3]),(m[2]-m[0])*E,(m[3]-m[1])*E);k.fillStyle='#8fd6bd';for(const p of po){k.beginPath();k.arc(X(p[0]),Y(p[1]),p[2]*E,0,7);k.fill()}
+ for(const n of NOM){const a=r.a+AN[n],v=Math.min(80,r['v'+n])/100,pr=r[n]<(n==='C'?20:s),x=r.x+Math.cos(a)*RB,y=r.y+Math.sin(a)*RB;k.strokeStyle=CO[n];k.globalAlpha=pr?1:.5;k.lineWidth=pr?4:1.5;k.setLineDash(pr?[]:[6,5]);k.beginPath();k.moveTo(X(x),Y(y));k.lineTo(X(x+Math.cos(a)*v),Y(y+Math.sin(a)*v));k.stroke()}k.setLineDash([]);k.globalAlpha=1;
+ k.save();k.translate(X(r.x),Y(r.y));k.rotate(-r.a);const q=RB*E;k.fillStyle='#14231d';k.strokeStyle='#f1efb9';k.lineWidth=1.5;for(const c of[-1,1]){k.beginPath();k.roundRect(-q*.42,c*q*.86-q*.16,q*.84,q*.32,3);k.fill();k.stroke()}
+ k.fillStyle=r.co>.4?'#ff6f59':'#fcfdf8';k.beginPath();k.arc(0,0,q*.84,0,7);k.fill();k.fillStyle='#0a4535';k.fillRect(-q*.42,-q*.32,q*.64,q*.64);k.fillStyle='#14231d';for(const n of NOM){k.save();k.rotate(-AN[n]);k.fillRect(q*.76,-q*.2,q*.24,q*.4);k.restore()}k.restore();
+ {const[w,H]=fit(gc,g);if(!w)return;const t1=Math.max(12,T),X=t=>44+(w-60)*(t-t1+12)/12,Y=d=>H-30-(H-46)*d/80;g.font='13px Inter,sans-serif';g.lineWidth=1;g.strokeStyle='#f1efb93d';g.fillStyle='#f1efb9';
+ for(let i=0;i<=12;i+=3){const x=X(t1-12+i);g.beginPath();g.moveTo(x,16);g.lineTo(x,H-30);g.stroke();g.textAlign=i===12?'right':'center';g.fillText(i===12?'0 s':'−'+(12-i)+' s',x+(i===12?6:0),H-10)}
+ g.textAlign='right';for(let d=0;d<=80;d+=20){g.beginPath();g.moveTo(44,Y(d));g.lineTo(w-16,Y(d));g.stroke();g.fillText(d===80?'80 cm':d,d===80?43:36,Y(d)+4)}
+ g.setLineDash([7,6]);g.lineWidth=2;for(const[d,c]of[[s,'#fcfdf8'],[20,CO.C]]){g.strokeStyle=c;g.beginPath();g.moveTo(44,Y(d));g.lineTo(w-16,Y(d));g.stroke()}g.setLineDash([]);g.lineWidth=2.5;g.lineJoin='round';
+ NOM.forEach((n,i)=>{g.strokeStyle=CO[n];g.beginPath();for(const p of h)g.lineTo(X(p[0]),Y(p[i+1]));g.stroke()})}}
+const poser=(x,y)=>{const i=po.findIndex(p=>Math.hypot(p[0]-x,p[1]-y)<p[2]+.03);if(i>=0){po.splice(i,1);return true}if(po.length>13||Math.hypot(r.x-x,r.y-y)<RB+.09||BL.some(m=>x>m[0]-.02&&x<m[2]+.02&&y>m[1]-.02&&y<m[3]+.02))return false;po.push([x,y,.07]);return true};
+kc.addEventListener('click',e=>{const q=kc.getBoundingClientRect(),E=q.width/AX;poser((e.clientX-q.left)/E,(q.bottom-e.clientY)/E)});
+$('bob').addEventListener('click',()=>{for(const d of[.5,.4,.3])if(!po.some(p=>Math.hypot(p[0]-r.x-Math.cos(r.a)*d,p[1]-r.y-Math.sin(r.a)*d)<.16)&&poser(r.x+Math.cos(r.a)*d,r.y+Math.sin(r.a)*d))break});
+$('brec').addEventListener('click',e=>{rec=!rec;e.currentTarget.setAttribute('aria-pressed',rec)});
+const pause=v=>{arret=v;$('bpau').setAttribute('aria-pressed',v)};pause(arret);$('bpau').addEventListener('click',()=>pause(!arret));
+$('braz').addEventListener('click',()=>{po=P0.map(p=>[...p]);r=nouveau(...zero);T=0;h=[];tr=[];reste=0});
+for(const i of['bv','bs','ba'])$(i).addEventListener('input',texte);
+robA={texte,image}}
+
 /* ---------- Rapport : une image par page ---------- */
 const NP=17,pg=$('pages');let np=0;
 pg.innerHTML=Array.from({length:NP},(_,i)=>`<img loading="lazy" src="rapport/page-${String(i+1).padStart(2,'0')}.webp" width="1158" height="1638" alt="Rapport, page ${i+1}">`).join('');
@@ -926,13 +1067,13 @@ function ouvre(id,z=$(id).dataset.z,va=true){const av=ouvert[z];ouvert[z]=id;for
  const B=[...document.querySelectorAll(`#${z} .choix button`)];for(const b of B)b.setAttribute('aria-expanded',b.dataset.p===id);
  if(!va)return;if(id)$(id).scrollIntoView({behavior:'instant'});else{(B.find(b=>b.dataset.p===av)||B[0]).focus({preventScroll:true});$(z).scrollIntoView({behavior:'instant'})}}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b&&!b.closest('.presets')){ouvre(b.dataset.p,b.dataset.z);garde()}});
-const F=['volant','vit',...G,'dph','dec','vmo','mas','hau'],garde=()=>hot?.snapshot?.(()=>({sol,ouvert,v:3,f:F.map(i=>$(i).value)}));
+const F=['volant','vit',...G,'dph','dec','vmo','mas','hau','bv','bs','ba'],garde=()=>hot?.snapshot?.(()=>({sol,ouvert,v:3,f:F.map(i=>$(i).value)}));
 addEventListener('input',garde);
 function go(d){const an=location.hash.slice(1),el=an&&document.querySelector('.projet[id="'+CSS.escape(an)+'"]');for(const z in ouvert)ouvre(d?.v===3?d.ouvert[z]:'',z,false);if(!d&&el)ouvre(an);if(d?.f&&d.v===3){sol=d.sol;d.f.forEach((v,n)=>$(F[n]).value=v)}
  langue(LG);taille();regle();
  const rA=new ResizeObserver(taille),rP=new ResizeObserver(pid),rB=new ResizeObserver(regle),rC=new ResizeObserver(()=>{if(RM){dessine(1e9);nage(0)}});rA.observe(cv);rP.observe(pc.parentNode);rP.observe(yc);new ResizeObserver(()=>{tg=-1}).observe(gc);rB.observe(document.body);rC.observe(cc);rC.observe(nc);
- const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.target===cv)vuA=e.isIntersecting;else if(e.target===nc)vuN=e.isIntersecting;else if(e.target===lc)vuL=e.isIntersecting;else if(e.target===$('turtlebot'))vuT=e.isIntersecting;else{if(e.isIntersecting&&!vuC)t0=performance.now();vuC=e.isIntersecting}}));io.observe(cv);io.observe(cc);io.observe(nc);io.observe(lc);io.observe($('turtlebot'));
- const boucle=t=>{if(vuA)bras(t);if(vuN&&!RM)nage(t);if(vuL)largue(t);if(vuT)tortue(t);if(vuC&&!RM)dessine(Math.max(0,t-t0)%7000);requestAnimationFrame(boucle)};requestAnimationFrame(boucle)}
+ const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.target===cv)vuA=e.isIntersecting;else if(e.target===nc)vuN=e.isIntersecting;else if(e.target===lc)vuL=e.isIntersecting;else if(e.target===$('robot'))vuR=e.isIntersecting;else if(e.target===$('turtlebot'))vuT=e.isIntersecting;else{if(e.isIntersecting&&!vuC)t0=performance.now();vuC=e.isIntersecting}}));io.observe(cv);io.observe(cc);io.observe(nc);io.observe(lc);io.observe($('turtlebot'));io.observe($('robot'));
+ const boucle=t=>{if(vuA)bras(t);if(vuN&&!RM)nage(t);if(vuL)largue(t);if(vuT)tortue(t);if(vuR)robA.image(t);if(vuC&&!RM)dessine(Math.max(0,t-t0)%7000);requestAnimationFrame(boucle)};requestAnimationFrame(boucle)}
 hot?.ready?hot.ready(go):go(hot?.data);
 }
 </script>
