@@ -65,7 +65,7 @@ nav a:hover{background:#ffffff1f}
 .choix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .choix button{display:flex;flex-direction:column;align-items:stretch;padding:0;border:0;border-radius:4px;overflow:hidden;background:var(--papier);color:var(--encre);text-align:left;white-space:normal;box-shadow:0 2px 3px #00000040,0 14px 28px -14px #00000080;transition:transform .18s}
 .choix button:hover{transform:translateY(-4px)}
-.choix svg,.choix img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 22%;background:var(--deep)}
+.choix svg{display:block;width:100%;aspect-ratio:16/9;background:var(--deep)}
 .choix span{padding:16px 18px 18px;font:400 15px/1.45 Inter,sans-serif;color:var(--gris);border-top:5px solid transparent;flex:1}
 .choix b{display:block;font:700 20px/1.2 "Inter Tight",sans-serif;color:var(--encre);margin-bottom:6px}
 .choix em{display:block;font-style:normal;font-weight:600;color:var(--encre);margin-top:8px}
@@ -149,7 +149,7 @@ footer li{display:flex;justify-content:space-between;padding:12px 0;border-botto
 }
 @media(max-width:1300px){#regle .g{display:none}}
 @media(max-width:900px){.proto{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pieces{grid-column:1/-1}}
-@media(max-width:760px){.choix,.choix.deuxc{grid-template-columns:minmax(0,1fr);gap:12px}.choix button{flex-direction:row}.choix svg,.choix img{width:34%;aspect-ratio:auto;flex:none}.choix span{border-top:0;border-left:5px solid transparent;padding:14px}.choix [aria-expanded=true] span{border-left-color:var(--rouge)}.choix b{font-size:18px}}
+@media(max-width:760px){.choix,.choix.deuxc{grid-template-columns:minmax(0,1fr);gap:12px}.choix button{flex-direction:row}.choix svg{width:34%;aspect-ratio:auto;flex:none}.choix span{border-top:0;border-left:5px solid transparent;padding:14px}.choix [aria-expanded=true] span{border-left-color:var(--rouge)}.choix b{font-size:18px}}
 @media(max-width:700px){.etapes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.proto{grid-template-columns:minmax(0,1fr)}nav .opt{display:none}nav .wrap{gap:4px}.sols button{grid-template-columns:7.8em minmax(0,1fr) 3.2em;padding:0 6px;font-size:14px}.cle div{padding:10px 8px;font-size:13px}.cle strong{font-size:18px}dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.choix button{transition:none}.projet .feuille{animation:none}}
@@ -168,7 +168,7 @@ footer li{display:flex;justify-content:space-between;padding:12px 0;border-botto
   <h1>Romain Clerc</h1>
   <p class="role">Élève ingénieur en 2e année à SeaTech Toulon, parcours SYSMER</p>
   <p>Je modélise des machines qui bougent, puis je vérifie qu'elles se comportent comme prévu. Commencez par bouger ce bras : il calcule ses deux angles pour atteindre votre pointeur.</p>
-  <div class="ctas"><button type="button" class="btn p" data-p="simulateur">Conduire le camion</button><a class="btn" href="#contact">Me contacter</a></div>
+  <div class="ctas"><a class="btn p" href="#contact">Me contacter</a></div>
  </div>
  <div class="stage">
   <canvas id="arm" role="img" aria-label="Bras robotique à deux axes qui suit le pointeur"></canvas>
@@ -182,7 +182,7 @@ footer li{display:flex;justify-content:space-between;padding:12px 0;border-botto
  <h2 class="intitule">Quel projet voulez-vous voir ?</h2>
  <div class="choix">
   <button type="button" data-p="simulateur" aria-controls="simulateur"><svg viewBox="0 0 320 180" aria-hidden="true"><path d="M20 150C120 150 190 120 225 25" fill="none" stroke="#f1efb9" stroke-width="4" stroke-dasharray="10 9"/><path d="M20 150C140 150 220 135 292 72" fill="none" stroke="#ff6f59" stroke-width="5"/><g transform="translate(248 104) rotate(-36)"><rect x="-44" y="-13" width="58" height="26" rx="2" fill="#fcfdf8"/><rect x="18" y="-12" width="20" height="24" rx="4" fill="#ff6f59"/></g></svg><span><b>Simulateur de camion en virage</b>MATLAB, dynamique du véhicule<em>Terminé</em></span></button>
-  <button type="button" data-p="largage" aria-controls="largage"><img src="largage/face.webp" alt=""><span><b>Système de largage</b>CAO, servomoteur et Arduino<em>Prototype réalisé</em></span></button>
+  <button type="button" data-p="largage" aria-controls="largage"><svg viewBox="0 0 320 180" aria-hidden="true"><path d="M118 0L112 26M146 0L142 26M174 0L178 26M202 0L208 26" stroke="#f1efb9" stroke-width="2.5"/><path d="M106 84C106 150 132 170 160 170S210 150 210 98" fill="none" stroke="#f1efb9" stroke-width="4"/><circle cx="159" cy="137" r="29" fill="#8fd6bd"/><path d="M152 103H166L159 113Z" fill="#8fd6bd"/><path d="M141 129A20 20 0 0 1 155 118" fill="none" stroke="#fff" stroke-width="3"/><path d="M107 96L166 170M122 84L194 157M150 84L207 128M178 84L210 110M208 116L146 169M206 88L124 157M172 84L111 134M140 84L106 112" stroke="#f1efb9" stroke-width="1.5" opacity=".65"/><rect x="88" y="26" width="144" height="58" rx="3" fill="#14231d" stroke="#f1efb9" stroke-width="3"/><rect x="102" y="42" width="46" height="26" fill="#0a4535" stroke="#f1efb9" stroke-width="2.5"/><path d="M168 55L200 53" stroke="#fcfdf8" stroke-width="2.5"/><path d="M138 55H168" stroke="#ff6f59" stroke-width="10" stroke-linecap="round"/><circle cx="138" cy="55" r="4" fill="#fcfdf8"/><g fill="none" stroke="#fcfdf8" stroke-width="5" stroke-linecap="round"><circle cx="209" cy="51" r="9"/><path d="M209 61L213 76C228 86 222 106 207 103"/><path d="M207 103L204 80" stroke-width="3"/></g></svg><span><b>Système de largage</b>CAO, servomoteur et Arduino<em>Prototype réalisé</em></span></button>
   <button type="button" data-p="nageoire" aria-controls="nageoire"><svg viewBox="0 0 320 180" aria-hidden="true"><path d="M160 150L72 40A141 141 0 0 1 248 40Z" fill="#f1efb926"/><g transform="rotate(16 160 150)"><path d="M153 150C138 90 142 50 142 16Q160 26 178 16C178 50 182 90 167 150Z" fill="#ff6f59"/></g><path d="M160 150L112 42" stroke="#f1efb9" stroke-width="3" stroke-dasharray="7 6"/><path d="M160 150L248 72" stroke="#8fd6bd" stroke-width="3" stroke-dasharray="7 6"/><circle cx="112" cy="42" r="7" fill="#f1efb9"/><circle cx="248" cy="72" r="7" fill="#8fd6bd"/><circle cx="160" cy="150" r="20" fill="#fcfdf8"/><circle cx="160" cy="150" r="7" fill="#14231d"/></svg><span><b>Nageoire à mouvement variable</b>Mécanisme à différentiel<em>En cours</em></span></button>
  </div>
 </div></section>
@@ -329,22 +329,31 @@ footer li{display:flex;justify-content:space-between;padding:12px 0;border-botto
 <section id="profil"><div class="wrap deux">
  <div class="feuille"><h2>Parcours</h2><dl>
   <dt>Été 2027</dt><dd>Stage de 2e année à MCI Innsbruck, en Autriche, du 3 mai au 20 août.</dd>
+  <dt>Été 2026</dt><dd>Stage développement et IoT chez Watteco, à La Seyne-sur-Mer. J'ai développé un outil qui génère les fichiers JSON de configuration de capteurs LoRaWAN.</dd>
   <dt>Depuis 2025</dt><dd>Cycle ingénieur à SeaTech, Université de Toulon. Parcours SYSMER, systèmes mécatroniques et robotiques.</dd>
+  <dt>2023 à 2025</dt><dd>Classe préparatoire maths-physique au lycée Carnot, à Dijon.</dd>
+  <dt>2023</dt><dd>Baccalauréat maths, physique et anglais, mention bien.</dd>
  </dl></div>
  <div class="feuille"><h2>Outils</h2><dl>
-  <dt>MATLAB</dt><dd>Simulateur de camion : modèle, intégration et interface.</dd>
+  <dt>MATLAB</dt><dd>Simulateur de camion : modèle, intégration et interface. Simulation sous Simulink.</dd>
   <dt>3DEXPERIENCE</dt><dd>CAO du système de largage.</dd>
   <dt>Arduino</dt><dd>Commande du servomoteur de largage.</dd>
   <dt>Python</dt><dd>Exercices de robotique autonome.</dd>
   <dt>ROS 2</dt><dd>TP sur TurtleBot : pilotage, nœud filtre et SLAM.</dd>
   <dt>LaTeX</dt><dd>Rédaction du rapport sur le camion.</dd>
  </dl></div>
+ <div class="feuille"><h2>Langues</h2><dl>
+  <dt>Français</dt><dd>Langue maternelle.</dd>
+  <dt>Anglais</dt><dd>Avancé, 985 sur 990 au TOEIC.</dd>
+  <dt>Espagnol</dt><dd>Conversation.</dd>
+ </dl></div>
+ <div class="feuille"><h2>En dehors des cours</h2><p style="margin-top:14px">Escalade, randonnée et aviation.</p></div>
 </div></section>
 </main>
 
 <footer id="contact"><div class="wrap">
  <div><h2>Me contacter</h2><p style="margin-top:12px">Pour un projet, une question sur le simulateur ou une collaboration.</p></div>
- <ul><li>GitHub <a href="https://github.com/romcle">github.com/romcle</a></li></ul>
+ <ul><li>E-mail <a href="mailto:romainclerc618@gmail.com">romainclerc618@gmail.com</a></li><li>LinkedIn <a href="https://www.linkedin.com/in/romainclercseatech/">romainclercseatech</a></li><li>GitHub <a href="https://github.com/romcle">github.com/romcle</a></li></ul>
 </div></footer>
 
 <script>
