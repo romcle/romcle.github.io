@@ -5,6 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Romain Clerc, élève ingénieur en mécatronique et robotique</title>
 <meta name="description" content="Portfolio de Romain Clerc, élève ingénieur à SeaTech Toulon : simulateur de camion, système de largage, nageoire à différentiel et labos interactifs de robotique.">
+<link rel="canonical" href="https://romcle.github.io/">
+<link rel="alternate" hreflang="fr" href="https://romcle.github.io/">
+<link rel="alternate" hreflang="en" href="https://romcle.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://romcle.github.io/">
+<link rel="icon" href="/icone.svg" type="image/svg+xml">
+<link rel="icon" href="/icone.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/icone.png">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Romain Clerc">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://romcle.github.io/">
+<meta property="og:title" content="Romain Clerc, élève ingénieur en mécatronique et robotique">
+<meta property="og:description" content="Portfolio de Romain Clerc, élève ingénieur à SeaTech Toulon : simulateur de camion, système de largage, nageoire à différentiel et labos interactifs de robotique.">
+<meta property="og:image" content="https://romcle.github.io/apercu-fr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://romcle.github.io/", "inLanguage": "fr", "mainEntity": {"@type": "Person", "@id": "https://romcle.github.io/#romain-clerc", "name": "Romain Clerc", "givenName": "Romain", "familyName": "Clerc", "url": "https://romcle.github.io/", "jobTitle": "Élève ingénieur en mécatronique et robotique", "affiliation": {"@type": "CollegeOrUniversity", "name": "SeaTech, Université de Toulon"}, "knowsAbout": ["Mécatronique", "Robotique", "ROS 2", "MATLAB", "Simulink", "3DEXPERIENCE", "Arduino", "Python"], "knowsLanguage": ["fr", "en", "es"], "sameAs": ["https://www.linkedin.com/in/romainclercseatech/", "https://github.com/romcle"]}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -59,7 +77,7 @@ nav a:hover{background:#ffffff1f}
 .modes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.modes button{padding:0 14px}
 .modes [aria-pressed=true]{background:var(--mat);border-color:var(--mat);color:#fff}
 
-.lang{display:flex;gap:2px}.lang button{border:0;padding:0 9px;font-size:14px;color:#d8e6de}.lang button:hover{background:#ffffff1f}.lang [aria-pressed=true]{background:#fcfdf8;color:var(--encre)}
+nav .lang{display:flex;gap:2px}nav .lang a{display:flex;align-items:center;min-height:44px;border-radius:4px;padding:0 9px;font-size:14px;font-weight:600;color:#d8e6de;text-decoration:none}nav .lang a:hover{background:#ffffff1f}nav .lang [aria-current]{background:#fcfdf8;color:var(--encre)}
 .bilan{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;margin-top:18px;align-items:start}
 #bot{width:100%;aspect-ratio:3/1.92;display:block;background:#0a4535;cursor:crosshair}
 #robot .piste{align-self:start}
@@ -169,7 +187,7 @@ footer li{display:flex;justify-content:space-between;padding:12px 0;border-botto
 <nav aria-label="Navigation principale"><div class="wrap">
  <b>Romain Clerc</b>
  <a href="#projets">Projets</a><a href="#labo" class="opt">Labo</a><a href="#profil" class="opt">Profil</a><a href="#contact">Contact</a>
- <span class="lang" role="group" aria-label="Langue du site"><button type="button" lang="fr" data-l="fr" aria-label="Français">FR</button><button type="button" lang="en" data-l="en" aria-label="English">EN</button></span>
+ <span class="lang" role="group" aria-label="Langue du site"><a href="/" lang="fr" hreflang="fr" data-l="fr" aria-label="Français">FR</a><a href="/en/" lang="en" hreflang="en" data-l="en" aria-label="English">EN</a></span>
 </div></nav>
 
 <header class="hero"><div class="wrap">
@@ -256,8 +274,8 @@ footer li{display:flex;justify-content:space-between;padding:12px 0;border-botto
   </div>
   <h3 class="sous">Le prototype en photos</h3>
   <div class="proto">
-   <figure><img src="largage/face.webp" width="787" height="1080" loading="lazy" alt="Le prototype suspendu : caisson noir, servomoteur à palonnier bleu, mousqueton ouvert et filet en dessous"><button class="rep" data-r="1" style="left:53%;top:23%" aria-label="1 : Caisson imprimé en 3D">1</button><button class="rep" data-r="2" style="left:46%;top:34%" aria-label="2 : Servomoteur Hitec HS-5685MH">2</button><button class="rep" data-r="3" style="left:82%;top:42%" aria-label="3 : Mousqueton à ouverture rapide">3</button><button class="rep" data-r="4" style="left:56%;top:71%" aria-label="4 : Filet">4</button></figure>
-   <figure><img src="largage/dessus.webp" width="787" height="1080" loading="lazy" alt="Le caisson vu de dessus : carte électronique, plaque d'essai, batterie et câblage"><button class="rep" data-r="5" style="left:60%;top:68%" aria-label="5 : Carte Elegoo Uno R3">5</button><button class="rep" data-r="6" style="left:29%;top:60%" aria-label="6 : Batterie">6</button></figure>
+   <figure><img src="/largage/face.webp" width="787" height="1080" loading="lazy" alt="Le prototype suspendu : caisson noir, servomoteur à palonnier bleu, mousqueton ouvert et filet en dessous"><button class="rep" data-r="1" style="left:53%;top:23%" aria-label="1 : Caisson imprimé en 3D">1</button><button class="rep" data-r="2" style="left:46%;top:34%" aria-label="2 : Servomoteur Hitec HS-5685MH">2</button><button class="rep" data-r="3" style="left:82%;top:42%" aria-label="3 : Mousqueton à ouverture rapide">3</button><button class="rep" data-r="4" style="left:56%;top:71%" aria-label="4 : Filet">4</button></figure>
+   <figure><img src="/largage/dessus.webp" width="787" height="1080" loading="lazy" alt="Le caisson vu de dessus : carte électronique, plaque d'essai, batterie et câblage"><button class="rep" data-r="5" style="left:60%;top:68%" aria-label="5 : Carte Elegoo Uno R3">5</button><button class="rep" data-r="6" style="left:29%;top:60%" aria-label="6 : Batterie">6</button></figure>
    <ol class="pieces"><li><button data-r="1"><i>1</i><span><b>Caisson imprimé en 3D</b>Il est suspendu par quatre anneaux et porte tout le système.</span></button></li><li><button data-r="2"><i>2</i><span><b>Servomoteur Hitec HS-5685MH</b>Il déclenche le largage.</span></button></li><li><button data-r="3"><i>3</i><span><b>Mousqueton à ouverture rapide</b>Ouvert sur la photo.</span></button></li><li><button data-r="4"><i>4</i><span><b>Filet</b>Il porte le ballon d'eau.</span></button></li><li><button data-r="5"><i>5</i><span><b>Carte Elegoo Uno R3</b>Compatible Arduino, elle commande le servomoteur.</span></button></li><li><button data-r="6"><i>6</i><span><b>Batterie</b>Elle alimente le système.</span></button></li></ol>
   </div>
  </article>
@@ -739,14 +757,14 @@ const EN={"Robot autonome à télémètres":"Autonomous robot with rangefinders"
 "Escalade, randonnée et aviation.":"Climbing, hiking and aviation.",
 "Pour un projet, une question sur le simulateur ou une collaboration.":"For a project, a question about the simulator or a collaboration.",
 "E-mail":"Email"};
-let LG='fr';{const u=new URLSearchParams(location.search).get('lang');let m;try{m=localStorage.getItem('langue')}catch{}const v=u||m||navigator.language||'fr';LG=/^fr/i.test(v)?'fr':'en'}
+let LG=document.documentElement.lang;{const v=new URLSearchParams(location.search).get('lang');let m;try{m=localStorage.getItem('langue')}catch{}if(LG==='fr'&&(v||m)==='en')location.replace('/en/'+location.hash)}
 const tx=s=>LG==='en'?EN[s]??s:s,FIXE=[];
 {const net=s=>s.trim().replace(/\s+/g,' '),w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(w.nextNode()){const e=w.currentNode,k=net(e.data);if(EN[k]&&e.parentNode.tagName!=='SCRIPT')FIXE.push([v=>e.data=v,k,e.data.match(/^\s*/)[0],e.data.match(/\s*$/)[0]])}
 for(const a of['aria-label','alt'])for(const e of document.querySelectorAll('['+a+']')){const k=e.getAttribute(a);if(EN[k]&&!e.dataset.l)FIXE.push([v=>e.setAttribute(a,v),k,'',''])}
 const d=document.querySelector('meta[name=description]');if(d)FIXE.push([v=>d.content=v,d.content,'','']);const t=document.title;FIXE.push([v=>document.title=v,t,'',''])}
-function langue(g){LG=g;document.documentElement.lang=g;for(const[f,k,a,z]of FIXE)f(a+tx(k)+z);for(const b of document.querySelectorAll('[data-l]'))b.setAttribute('aria-pressed',b.dataset.l===g);
+function langue(g){LG=g;document.documentElement.lang=g;for(const[f,k,a,z]of FIXE)f(a+tx(k)+z);for(const b of document.querySelectorAll('[data-l]'))b.dataset.l===g?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current');
  calc();pid();regN();regL();maj();dis(dis.s,dis.n);dit='';etatT();courbe();robA.texte();[...pg.children].forEach((e,i)=>e.alt=tx('Rapport, page')+' '+(i+1))}
-for(const b of document.querySelectorAll('[data-l]'))b.addEventListener('click',()=>{const g=b.dataset.l;langue(g);try{localStorage.setItem('langue',g)}catch{}try{const u=new URL(location.href);if(u.searchParams.has('lang')){u.searchParams.set('lang',g);history.replaceState(null,'',u)}}catch{}});
+for(const b of document.querySelectorAll('[data-l]'))b.addEventListener('click',()=>{try{localStorage.setItem('langue',b.dataset.l)}catch{}b.hash=ouvert.projets||ouvert.labo||''});
 const pct=(x,n=0)=>fr(x,n)+(LG==='en'?'%':' %');
 const fr=(x,n=0)=>x.toLocaleString(LG==='en'?'en-GB':'fr-FR',{minimumFractionDigits:n,maximumFractionDigits:n});
 const fit=(c,x)=>{const d=devicePixelRatio||1,w=c.clientWidth,h=c.clientHeight,pw=Math.round(w*d),ph=Math.round(h*d);if(c.width===pw&&c.height===ph&&x.reset)x.reset();else{c.width=pw;c.height=ph}x.setTransform(d,0,0,d,0,0);return[w,h]};
@@ -1025,7 +1043,7 @@ robA={texte,image}}
 
 /* ---------- Rapport : une image par page ---------- */
 const NP=17,pg=$('pages');let np=0;
-pg.innerHTML=Array.from({length:NP},(_,i)=>`<img loading="lazy" src="rapport/page-${String(i+1).padStart(2,'0')}.webp" width="1158" height="1638" alt="Rapport, page ${i+1}">`).join('');
+pg.innerHTML=Array.from({length:NP},(_,i)=>`<img loading="lazy" src="/rapport/page-${String(i+1).padStart(2,'0')}.webp" width="1158" height="1638" alt="Rapport, page ${i+1}">`).join('');
 const maj=()=>{$('pn').textContent=`Page ${np+1} ${tx('sur')} ${NP}`;$('pp').disabled=!np;$('ps').disabled=np===NP-1};
 const va=i=>{np=Math.max(0,Math.min(NP-1,i));const e=pg.children[np];pg.scrollTo({left:e.offsetLeft-pg.offsetLeft-(pg.clientWidth-e.clientWidth)/2,behavior:RM?'auto':'smooth'});maj()};
 let att=0;pg.addEventListener('scroll',()=>{clearTimeout(att);att=setTimeout(()=>{const m=pg.scrollLeft+pg.clientWidth/2;let b=1e9;[...pg.children].forEach((e,i)=>{const d=Math.abs(e.offsetLeft-pg.offsetLeft+e.clientWidth/2-m);if(d<b){b=d;np=i}});maj()},120)});
