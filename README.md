@@ -1,0 +1,7 @@
+# Portfolio de Romain Clerc
+
+Site en ligne : https://romcle.github.io
+
+Projets présentés : simulateur de camion en virage, système de largage, nageoire à mouvement variable. Le labo contient une simulation de TurtleBot avec LiDAR et un réglage de PID.
+
+Le site tient dans `index.html`, en HTML, CSS et JavaScript sans bibliothèque.
